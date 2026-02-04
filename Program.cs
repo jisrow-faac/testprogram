@@ -8,7 +8,7 @@ namespace TestProgram
         {
             Console.Write("Enter a name: ");
             string name = Console.ReadLine();
-            Console.WriteLine(string.Format("Hello, {0}!", name));
+            Console.WriteLine(string.Format("Hello, {0}! It is {1}.", name, DateTime.Now.ToLongDateString()));
         }
     }
 }
