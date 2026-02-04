@@ -6,7 +6,9 @@ namespace TestProgram
     {
         static void Main(string[] args)
         {
-            Console.WriteLine("Hello, World!");
+            Console.Write("Enter a name: ");
+            string name = Console.ReadLine();
+            Console.WriteLine(string.Format("Hello, {0}!", name));
         }
     }
 }
